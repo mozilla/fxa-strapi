@@ -87,6 +87,11 @@
       "type": "component",
       "component": "entitlements.webhooks",
       "repeatable": true
+    },
+    "authorizedClients": {
+      "type": "component",
+      "component": "entitlements.authorized-clients",
+      "repeatable": true
     }
   }
 }
