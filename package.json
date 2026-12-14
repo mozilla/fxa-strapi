@@ -10,16 +10,16 @@
     "strapi": "strapi"
   },
   "dependencies": {
-    "@strapi/plugin-cloud": "5.51.0",
-    "@strapi/plugin-graphql": "^5.51.0",
-    "@strapi/plugin-users-permissions": "5.51.0",
-    "@strapi/strapi": "5.51.2",
+    "@strapi/plugin-cloud": "5.62.0",
+    "@strapi/plugin-graphql": "^5.62.0",
+    "@strapi/plugin-users-permissions": "5.62.0",
+    "@strapi/strapi": "5.62.0",
     "better-sqlite3": "13.0.1",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
-    "react-router-dom": "^6.30.4",
+    "react-router-dom": "^6.30.6",
     "strapi-plugin-multi-select": "git://github.com/julianpoy/strapi-plugin-multi-select.git",
-    "styled-components": "^6.4.4"
+    "styled-components": "^6.6.0"
   },
   "author": {
     "name": "A Strapi developer"
@@ -28,8 +28,9 @@
     "uuid": "b1da268c-10c0-406d-b98d-ed914cb49a68"
   },
   "engines": {
-    "node": ">=18.0.0 <=20.x.x",
+    "node": ">=22.0.0 <=24.x.x",
     "npm": ">=6.0.0"
   },
+  "packageManager": "npm@10.9.11",
   "license": "MIT"
 }
