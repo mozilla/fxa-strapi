@@ -138,6 +138,16 @@ export interface AccountsTosAndPrivacyNoticeDetails
   };
 }
 
+export interface EntitlementsAuthorizedClients extends Struct.ComponentSchema {
+  collectionName: 'components_entitlements_authorized_clients';
+  info: {
+    displayName: 'Authorized Clients';
+  };
+  attributes: {
+    clientId: Schema.Attribute.String & Schema.Attribute.Required;
+  };
+}
+
 export interface EntitlementsWebhooks extends Struct.ComponentSchema {
   collectionName: 'components_entitlements_webhooks';
   info: {
@@ -283,6 +293,7 @@ declare module '@strapi/strapi' {
       'accounts.shared': AccountsShared;
       'accounts.shared-backgrounds': AccountsSharedBackgrounds;
       'accounts.tos-and-privacy-notice-details': AccountsTosAndPrivacyNoticeDetails;
+      'entitlements.authorized-clients': EntitlementsAuthorizedClients;
       'entitlements.webhooks': EntitlementsWebhooks;
       'iap.apple-product-i-ds': IapAppleProductIDs;
       'iap.google-sk-us': IapGoogleSkUs;

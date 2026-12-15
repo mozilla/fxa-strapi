@@ -1244,6 +1244,10 @@ export interface ApiMeterMeter extends Struct.CollectionTypeSchema {
     draftAndPublish: true;
   };
   attributes: {
+    authorizedClients: Schema.Attribute.Component<
+      'entitlements.authorized-clients',
+      true
+    >;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;

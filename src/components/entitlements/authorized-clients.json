@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_entitlements_authorized_clients",
+  "info": {
+    "displayName": "Authorized Clients"
+  },
+  "options": {},
+  "attributes": {
+    "clientId": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "config": {}
+}
