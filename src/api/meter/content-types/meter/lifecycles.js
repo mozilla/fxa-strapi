@@ -12,6 +12,9 @@ function validateWindow(data) {
     }
     return;
   }
+  if (data.windowKind === 'anchored') {
+    return;
+  }
   if (!data.windowDurationMinutes) {
     throw new errors.ValidationError(`windowDurationMinutes is required for ${data.windowKind} meters`);
   }

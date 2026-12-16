@@ -1274,7 +1274,7 @@ export interface ApiMeterMeter extends Struct.CollectionTypeSchema {
         number
       >;
     windowKind: Schema.Attribute.Enumeration<
-      ['calendar', 'sliding', 'session']
+      ['calendar', 'sliding', 'session', 'anchored']
     > &
       Schema.Attribute.Required &
       Schema.Attribute.DefaultTo<'calendar'>;
