@@ -32,7 +32,8 @@
       "enum": [
         "calendar",
         "sliding",
-        "session"
+        "session",
+        "anchored"
       ]
     },
     "windowPeriod": {
